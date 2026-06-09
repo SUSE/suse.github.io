@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+User-agent: EasouSpider
+Disallow: /
+
+User-agent: NaverBot-1.0
+Disallow: /

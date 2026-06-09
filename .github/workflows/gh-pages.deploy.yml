@@ -34,7 +34,7 @@ jobs:
         with:
           path: static
       - name: Copy static files
-        run: cp -pr static/suse-open-source-policy.html out/
+        run: cp -pr static/{robots.txt,suse-open-source-policy.html} out/
       - name: Bundle for saving
         run: tar --directory out/ -hcf artifact.tar .
       - name: Saving bundle
